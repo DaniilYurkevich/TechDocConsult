@@ -1,0 +1,206 @@
+@import "../base/mixins.scss";
+
+header {
+  position: sticky;
+  top: 0px;
+  z-index: 3;
+  background-color: #ffffff;
+}
+
+.header {
+  &__logo {
+    position: relative;
+    width: 195px;
+    height: 25px;
+
+    @include media-breakpoint-up(lg) {
+      width: 22vw;
+      max-width: 312px;
+      height: 45px;
+    }
+
+    img {
+      z-index: 2;
+      position: absolute;
+      width: 100%;
+      height: 100%;
+      top: 0;
+      left: 0;
+    }
+
+    > a {
+      position: absolute;
+      width: 100%;
+      height: 100%;
+      top: 0;
+      left: 0;
+      cursor: pointer;
+      z-index: 3;
+    }
+  }
+  &__top {
+    border-bottom: 1px solid #d9d9d9;
+  }
+
+  &__wrapper {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 24px 0;
+  }
+
+  &__nav {
+    gap: 12px;
+    align-items: center;
+    position: absolute;
+    left: 0;
+    top: -100%;
+
+    @include media-breakpoint-up(lg) {
+      display: flex;
+      position: relative;
+    }
+
+    @include media-breakpoint-down(lg) {
+      position: absolute;
+      display: flex;
+      align-items: center;
+      flex-direction: column;
+      width: 100%;
+      background-color: #fff;
+      transform: translateY(-100vh);
+      z-index: 2;
+      pointer-events: none;
+      top: 0;
+      transition: transform 0.3s ease-in-out;
+      padding: 40px;
+
+      border-bottom: 1px solid #0e5ba73d;
+    }
+
+    &--active {
+      @include media-breakpoint-down(lg) {
+        transform: translateY(74px);
+        pointer-events: all;
+        box-shadow: 0 7px 9px 1px #0e5ba73d;
+      }
+    }
+  }
+
+  &__nav--active + &__btn-menu {
+    background-color: #fff;
+
+    &::before {
+      top: 3px;
+      transform: rotate(45deg);
+    }
+
+    &::after {
+      bottom: -3px;
+      transform: rotate(-45deg);
+    }
+  }
+
+  &__btn-menu {
+    position: relative;
+    width: 18px;
+    height: 2px;
+    border-radius: 16px;
+    background-color: #7f7e7e;
+    z-index: 4;
+    transition: 0.3s ease-in-out;
+
+    &::before,
+    &::after {
+      position: absolute;
+      content: "";
+      width: 100%;
+      height: 100%;
+      background-color: #292d32;
+      border-radius: 16px;
+      transition: 0.3s ease-in-out;
+    }
+
+    &::before {
+      top: -5px;
+    }
+
+    &::after {
+      bottom: -5px;
+    }
+
+    @include media-breakpoint-up(lg) {
+      display: none;
+    }
+  }
+
+  &__nav-list {
+    display: flex;
+
+    ul {
+      list-style-type: none;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 24px;
+      margin: 0;
+      padding-inline-start: 0;
+
+      @include media-breakpoint-up(lg) {
+        flex-direction: row;
+        order: inherit;
+      }
+    }
+
+    @include media-breakpoint-down(lg) {
+      order: 2;
+    }
+
+    @include media-breakpoint-up(lg) {
+      order: 1;
+    }
+  }
+
+  &__bottom {
+    padding: 8px 0;
+    display: none;
+
+    @include media-breakpoint-up(lg) {
+      display: block;
+    }
+  }
+
+  &__bottom-wrapper {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+  }
+
+  &__contacts {
+    width: 100%;
+    display: flex;
+    justify-content: flex-end;
+    gap: 12px;
+    align-items: center;
+  }
+
+  &__contact {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+
+    a {
+      letter-spacing: -0.9px;
+    }
+  }
+
+  &__btn {
+    order: 3;
+
+    @include media-breakpoint-between(lg, xl) {
+      span span {
+        display: none;
+      }
+    }
+  }
+}

@@ -1,0 +1,69 @@
+@import "../base/mixins.scss";
+
+.about-us-big {
+  padding-bottom: 140px;
+  padding-top: 24px;
+
+  @include media-breakpoint-up(lg) {
+    padding-top: 40px;
+  }
+
+  &__wrapper {
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+
+    @include media-breakpoint-up(lg) {
+      gap: 70px;
+      flex-direction: row;
+    }
+  }
+
+  &__text {
+    @include media-breakpoint-between(lg, xl) {
+      max-width: calc(100% - 486px - 70px);
+    }
+
+    @include media-breakpoint-up(xl) {
+      max-width: calc(100% - 616px - 70px);
+    }
+  }
+
+  &__title {
+    padding-bottom: 8px;
+
+    @include media-breakpoint-up(lg) {
+      padding-bottom: 12px;
+    }
+  }
+
+  &__text-btn {
+    margin-top: 7px;
+  }
+
+  &__image {
+    display: flex;
+    position: relative;
+    width: 100%;
+    height: 348px;
+    border-radius: 16px;
+    overflow: hidden;
+
+    img {
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+
+    @include media-breakpoint-between(lg, xl) {
+      height: 420px;
+    }
+
+    @include media-breakpoint-up(xl) {
+      height: 528px;
+    }
+  }
+}

@@ -1,0 +1,26 @@
+<section class="contact-us">
+  <div class="container">
+    <div class="contact-us__wrapper">
+      <div class="contact-us__image">
+        <img src="/assets/images/contact-us.png" alt="" />
+      </div>
+
+      <div class="contact-us__text">
+        @@include("../components/title.html", { text:"Получите бесплатную консультацию эксперта",
+        class:"contact-us__title"} )
+
+        <p>
+          Есть вопросы? Звоните! Наши менеджеры всегда готовы помочь и оказать консультации по
+          интересующим вопросам
+        </p>
+      </div>
+      <div class="contact-us__form">
+        <input type="text" placeholder="Ваше Имя" class="contact-us__input" />
+        <input type="tel" placeholder="Ваш Телефон" class="contact-us__input" id="phoneMask" />
+
+        @@include("../components/button.html", { text: "Получить консультацию", type: "button",
+        variant: "primary", class: "contact-us__btn", onclick: "" })
+      </div>
+    </div>
+  </div>
+</section>

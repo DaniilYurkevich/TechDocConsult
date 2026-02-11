@@ -1,0 +1,43 @@
+<header>
+  <div class="header__top">
+    <div class="container">
+      <div class="header__wrapper">
+        <div class="header__logo">
+          <a href="/index.html"></a>
+          <img src="/assets/images/logo-header.svg" alt="logo" />
+        </div>
+        <div class="header__nav">
+          <nav class="header__nav-list">
+            <ul>
+              <li><a href="/about-us.html">О компании</a></li>
+              <li><a href="/articles.html">Блог</a></li>
+              <!-- <li><a href="#">Вакансии</a></li> -->
+              <li><a href="/contacts.html">Контакты</a></li>
+            </ul>
+          </nav>
+          @@include("../components/search.html") @@include("../components/button.html", { text:
+          "Заказать <span>бесплатный</span> звонок", type: "button", variant: "primary", class:
+          "header__btn", onclick: "" })
+        </div>
+        <div class="header__btn-menu"></div>
+      </div>
+    </div>
+  </div>
+  <div class="header__bottom">
+    <div class="container">
+      <div class="header__bottom-wrapper">
+        @@if (showBreadcrumb == "true") { @@include("../components/breadcrumps.html")}
+        <div class="header__contacts">
+          <div class="header__contact">
+            <img src="/intermediate-svg/call.svg" alt="" class="header__contact-icon" />
+            <a href="tel:+74952680966" class="">+7 ( 495 ) 268 09 66</a>
+          </div>
+          <div class="header__contact">
+            <img src="/intermediate-svg/sms.svg" alt="" class="header__contact-icon" />
+            <a href="mailto:info@techdocconsult.ru" class="">info@techdocconsult.ru</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</header>

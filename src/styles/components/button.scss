@@ -1,0 +1,119 @@
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 18px 40px;
+  border-radius: 8px;
+  border: none;
+  cursor: pointer;
+  text-decoration: none;
+  font-family: inherit;
+  font-size: inherit;
+  line-height: 1;
+  transition: all 0.3s ease;
+  gap: 20px;
+  font-weight: 600;
+
+  &__text {
+    display: inline-block;
+  }
+
+  &:has(img) {
+    padding: 10px 8px 10px 16px;
+  }
+
+  &--primary {
+    background-color: #0862ac;
+    color: #ffffff;
+
+    &:hover {
+      background-color: #064a85;
+
+      img {
+        filter: brightness(0) saturate(100%) invert(24%) sepia(98%) saturate(1887%)
+          hue-rotate(182deg) brightness(93%) contrast(101%);
+      }
+    }
+
+    &:active {
+      background-color: #053a6b;
+    }
+
+    &:focus {
+      outline: 2px solid #0862ac;
+      outline-offset: 2px;
+    }
+  }
+
+  &--secondary {
+    background-color: #ffffff;
+    box-shadow: 0 0 8px 1px #292d3214;
+    color: #000000;
+
+    &:hover {
+      background-color: #f5f5f5;
+      color: #0862ac;
+    }
+
+    &:active {
+      background-color: #e8e8e8;
+    }
+
+    &:focus {
+      outline: 2px solid #0862ac;
+      outline-offset: 2px;
+    }
+  }
+
+  &--outline {
+    background-color: transparent;
+    color: #0862ac;
+    box-shadow: 0 0 8px 1px #292d3214;
+    font-size: 14px;
+    padding: 10px 16px;
+
+    &:hover {
+      background-color: #4d91c9;
+      color: #ffffff;
+    }
+
+    &:has(img) {
+      padding: 10px 8px 10px 16px;
+    }
+
+    &:hover {
+      background-color: #064a85;
+
+      img {
+        filter: brightness(0) saturate(100%) invert(24%) sepia(98%) saturate(1887%)
+          hue-rotate(182deg) brightness(93%) contrast(101%);
+      }
+    }
+  }
+
+  img {
+    width: 13px;
+    height: 13px;
+    transform: rotate(90deg);
+    transition: 0.3s ease;
+  }
+}
+
+.disable {
+  display: none;
+}
+
+.btn--has-arrow {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.btn__arrow {
+  font-weight: 400;
+  transition: transform 0.3s ease;
+}
+
+.btn--has-arrow:hover .btn__arrow {
+  transform: translateX(4px);
+}

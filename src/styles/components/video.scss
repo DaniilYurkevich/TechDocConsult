@@ -1,0 +1,17 @@
+@import "../base/mixins.scss";
+
+.video {
+  border-radius: 16px;
+  overflow: hidden;
+  width: 100%;
+  height: 360px;
+
+  iframe {
+    width: 100%;
+    height: 100%;
+  }
+
+  @include media-breakpoint-up(lg) {
+    height: 482px;
+  }
+}

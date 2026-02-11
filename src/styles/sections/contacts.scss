@@ -1,0 +1,126 @@
+@import "../base/mixins.scss";
+
+.contacts {
+  padding-bottom: 40px;
+  padding-top: 24px;
+
+  @include media-breakpoint-up(lg) {
+    padding-top: 15px;
+  }
+
+  #yandex-map-spb .ymaps-2-1-79-ground-pane,
+  #yandex-map-msk .ymaps-2-1-79-ground-pane {
+    filter: grayscale(100%);
+    -webkit-filter: grayscale(100%);
+  }
+
+  &__wrapper {
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+  }
+
+  &__item {
+    display: flex;
+    flex-direction: column-reverse;
+    gap: 20px;
+    padding: 16px;
+    border-radius: 16px;
+    box-shadow: 0 0 4px 1px #0000002b;
+
+    @include media-breakpoint-up(lg) {
+      flex-direction: row;
+    }
+  }
+
+  &__item-aside {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    width: calc(50% - 20px);
+  }
+
+  &__item-city {
+    display: flex;
+    flex-direction: column;
+    gap: 7px;
+
+    span {
+      color: #292d32;
+      font-size: 14px;
+      line-height: 100%;
+      letter-spacing: 0%;
+      vertical-align: middle;
+    }
+  }
+
+  &__item-city-name {
+    font-weight: 500;
+    font-size: 20px;
+    line-height: 100%;
+    text-transform: uppercase;
+    color: #0862ac;
+    margin: 0;
+    letter-spacing: 0.6px;
+  }
+
+  &__item-map {
+    border-radius: 16px;
+    overflow: hidden;
+    height: 187px;
+
+    @include media-breakpoint-up(lg) {
+      width: 50%;
+    }
+  }
+
+  &__item-mail,
+  &__item-phone {
+    position: relative;
+    display: flex;
+    gap: 16px;
+    align-items: center;
+    width: max-content;
+  }
+
+  &__item-info {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+
+    a {
+      position: relative;
+      color: #292d32;
+      font-weight: 500;
+      font-size: 16px;
+      line-height: 21px;
+      letter-spacing: 0.25px;
+      vertical-align: middle;
+
+      &:first-of-type {
+        &::after {
+          position: absolute;
+          top: 0;
+          left: -16px;
+          content: "";
+          width: 1px;
+          height: 100%;
+          background-color: #292d32;
+        }
+      }
+    }
+
+    div img {
+      position: relative;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      min-width: 24px;
+      min-height: 24px;
+      margin-right: 16px;
+
+      filter: brightness(0) saturate(100%) invert(17%) sepia(9%) saturate(736%) hue-rotate(168deg)
+        brightness(93%) contrast(91%);
+    }
+  }
+}

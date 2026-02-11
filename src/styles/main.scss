@@ -1,0 +1,38 @@
+// Libs
+// Base
+@import "base/functions";
+@import "base/mixins";
+@import "base/fonts";
+@import "base/root";
+@import "base/reboot";
+
+// Blocks
+@import "blocks/container";
+@import "blocks/header";
+@import "blocks/footer";
+
+// Components
+@import "components/button";
+@import "components/search";
+@import "components/title";
+@import "components/breadcrumps";
+@import "components/video";
+
+// Sections
+@import "sections/hero";
+@import "sections/about-us";
+@import "sections/about-us-big";
+@import "sections/contact-us";
+@import "sections/process";
+@import "sections/gratitude";
+@import "sections/services";
+@import "sections/blog";
+@import "sections/article";
+@import "sections/blog-slider";
+@import "sections/contacts";
+@import "sections/service";
+
+// Scripts
+
+@import "scripts/swiper.scss"; // Templates
+// ...

@@ -1,0 +1,76 @@
+@import "../base/mixins.scss";
+
+.search {
+  @include media-breakpoint-down(lg) {
+    order: 1;
+  }
+
+  @include media-breakpoint-up(lg) {
+    order: 2;
+  }
+
+  &__form {
+    position: relative;
+    display: flex;
+    align-items: center;
+    width: 100%;
+
+    @include media-breakpoint-up(lg) {
+      margin-left: 12px;
+      width: 171px;
+    }
+  }
+
+  &__form img {
+    position: absolute;
+    left: 16px;
+    width: 24px;
+    height: 24px;
+    z-index: 1;
+    pointer-events: none;
+    opacity: 1;
+    transition: opacity 0.3s ease;
+  }
+
+  &__form:has(input:focus) img,
+  &__form:has(input:not(:placeholder-shown)) img {
+    opacity: 0;
+  }
+
+  &__input {
+    width: 100%;
+    height: 100%;
+    padding: 17px 24px 18px 48px;
+    border: 1px solid #d1e0f0;
+    border-radius: 8px;
+    background-color: #ffffff;
+    background-repeat: no-repeat;
+    outline: none;
+    transition: border-color 0.3s ease, padding-left 0.3s ease;
+
+    &::placeholder {
+      font-weight: 400;
+      font-size: 16px;
+      line-height: 100%;
+      letter-spacing: 0;
+      color: #a0a0a0;
+      vertical-align: middle;
+    }
+
+    &:focus {
+      border-color: #0862ac;
+      padding-left: 16px;
+    }
+
+    &:not(:placeholder-shown) {
+      padding-left: 16px;
+    }
+
+    &::-webkit-search-decoration,
+    &::-webkit-search-cancel-button,
+    &::-webkit-search-results-button,
+    &::-webkit-search-results-decoration {
+      -webkit-appearance: none;
+    }
+  }
+}

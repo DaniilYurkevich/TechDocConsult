@@ -1,0 +1,106 @@
+@import "../base/mixins.scss";
+
+.gratitude {
+  overflow: hidden;
+
+  &__items.swiper {
+    padding-bottom: 10px;
+    overflow: visible !important;
+  }
+
+  &__title {
+    margin-bottom: 39px;
+    letter-spacing: 0.5px;
+  }
+
+  &__item {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+    padding: 16px;
+    border-radius: 16px;
+    box-shadow: 0 0 4px 1px #0862ac29;
+  }
+
+  &__info {
+    padding-top: 16px;
+  }
+
+  &__item-img {
+    display: none;
+    position: relative;
+    width: 100%;
+    height: 213px;
+    overflow: hidden;
+    border-radius: 16px;
+
+    img {
+      object-fit: cover;
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+    }
+
+    @include media-breakpoint-up(md) {
+      display: block;
+    }
+  }
+
+  &__info-company-author {
+    display: flex;
+    flex-direction: column;
+    gap: 7px;
+
+    p {
+      margin: 0;
+    }
+
+    p:last-child {
+      font-weight: 500;
+      color: #0862ac;
+    }
+  }
+
+  &__info-company {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+
+    p {
+      margin: 0;
+      font-size: 14px;
+    }
+
+    > p:last-child {
+      line-height: 128%;
+      font-style: italic;
+      font-weight: 600;
+      color: #000000b2;
+    }
+  }
+
+  &__btn {
+    height: 38px;
+    margin-top: 24px;
+
+    font-size: 12px;
+  }
+
+  &__info-company-logo {
+    max-width: 180px;
+    width: auto;
+    height: 62px;
+    position: relative;
+
+    img {
+      position: absolute;
+      width: 100%;
+      height: 100%;
+      top: 0;
+      left: 0;
+      object-fit: contain;
+    }
+  }
+}

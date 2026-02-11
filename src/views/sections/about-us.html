@@ -1,0 +1,27 @@
+<section class="about-us">
+  <div class="container">
+    <div class="about-us__wrapper">
+      <div class="about-us__text">
+        <div class="about-us__text-about">
+          @@include("../components/title.html", { text:"О Компании", class:"about-us__title", type:
+          "main" })
+          <p>
+            Компания <b>ТехДокКонсалт</b> организована группой технических специалистов с высшим
+            образованием и опытом работы в области технической и конструкторской документации в 1991
+            году и работает на рынке конструкторской документации более 27 лет.
+          </p>
+          <p>
+            На сегодняшний день Компания ТехДокКонсалт одна из ведущих организаций по разработке
+            технической и конструкторской документации в России.
+          </p>
+        </div>
+        @@include("../components/button-link.html", { text: "Узнать Больше", type: "link", variant:
+        "primary", class: "about-us__text-btn", href:"https://vk.com" })
+      </div>
+
+      <div class="about-us__image">
+        <img src="/assets/images/about-us.png" alt="about-us" />
+      </div>
+    </div>
+  </div>
+</section>

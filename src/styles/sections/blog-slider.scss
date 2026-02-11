@@ -1,0 +1,124 @@
+@import "../base/mixins.scss";
+
+.blog-slider {
+  margin-top: 44px;
+  padding: 50px 0;
+  background-color: #0862ac0f;
+
+  &__title {
+    font-size: 20px;
+    margin-bottom: 26px;
+    letter-spacing: 0.2px;
+
+    @include media-breakpoint-up(lg) {
+      font-size: 20px;
+    }
+  }
+
+  &__items {
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+
+    @include media-breakpoint-up(lg) {
+      flex-direction: row;
+    }
+  }
+
+  &__item {
+    display: flex;
+    flex-direction: column;
+    gap: 22px;
+    padding: 16px;
+    border-radius: 24px;
+    background-color: #fff;
+    box-shadow: 0 0 4px 1px #0000001f;
+  }
+
+  &__item-text {
+    overflow: hidden;
+    text-overflow: ellipsis;
+    display: -moz-box;
+    -moz-box-orient: vertical;
+    display: -webkit-box;
+    -webkit-line-clamp: 4;
+    -webkit-box-orient: vertical;
+    line-clamp: 4;
+    box-orient: vertical;
+
+    p {
+      margin: 0;
+    }
+  }
+
+  &__item-title-wr {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+  }
+
+  &__item-img {
+    width: 100%;
+    height: 220px;
+    position: relative;
+    overflow: hidden;
+    border-radius: 12px;
+
+    img {
+      position: absolute;
+      width: 100%;
+      height: 100%;
+      top: 0;
+      left: 0;
+      object-fit: cover;
+    }
+  }
+
+  &__item-status {
+    position: absolute;
+    z-index: 2;
+    top: 12px;
+    left: 12px;
+    font-size: 11px;
+    padding: 3px 24px;
+    border-radius: 16px;
+    border: 1px solid #fff;
+    color: #fff;
+    background-color: #0862ac1f;
+  }
+
+  &__item-text-wr {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    gap: 21px;
+    color: #292d32;
+  }
+
+  &__item-text-timepost {
+    color: #292d32;
+    font-size: 14px;
+    line-height: 100%;
+  }
+
+  &__item-title {
+    font-size: 20px;
+    font-weight: 500;
+    color: #0862ac;
+    text-transform: uppercase;
+    margin: 0;
+    letter-spacing: 0.6px;
+    line-height: 23px;
+  }
+
+  &__item-btn {
+    align-content: flex-end;
+    color: black;
+    width: max-content;
+
+    &:hover {
+      background-color: #fff;
+      color: #0862ac;
+    }
+  }
+}

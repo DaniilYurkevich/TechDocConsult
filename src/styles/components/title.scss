@@ -1,0 +1,13 @@
+@import "../base/mixins.scss";
+
+.title {
+  font-size: 24px;
+  font-weight: 700;
+  line-height: 100%;
+  letter-spacing: 1.5px;
+  vertical-align: middle;
+
+  @include media-breakpoint-up(lg) {
+    font-size: 32px;
+  }
+}
